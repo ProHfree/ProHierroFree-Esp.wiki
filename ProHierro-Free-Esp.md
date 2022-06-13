@@ -26,59 +26,58 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 ### Instalación
 
 Puede ver el siguiente video: [ Cómo descargar e instalar ProHierro Fre-Español](https://www.youtube.com/) ó
-* Descargar todos los archivos de este repositorio.
-* En AutoCAD abrimos un nuevo dibujo.
-* En la interfaz del nuevo dibujo, se procede a ejecutar el siguiente comando:
+1.  Descargar todos los archivos de este repositorio.
+2.  En AutoCAD abrimos un nuevo archivo de dibujo.
+3.  Ejecutar el siguiente comando:
 ```
 APPLOAD
 ```
 
-* Dirigirse a la carpeta que contiene los archivos descargados y cargar aquellos que tienen extensión .lsp
-![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/Appload.png)
+4.  Dirigirse a la carpeta que contiene los archivos descargados y cargar aquellos que tienen extensión .lsp
+![cargar-LSP](https://i.imgur.com/ZghI4Fo.png)
 
 
 Como se puede visualizar en la imagen.
 Los archivos son:
   * CAMBIAR.LSP
-  * datext.LSP
-  * Graficos.LSP
+  * Datext.lsp
+  * Graficos.lsp
   * LAYER-1.LSP
   * LEER.LSP
   * OBTENER.LSP
   * ph.LSP
   * plancorte.LSP
-* Dentro de la misma interfaz,existe la opción cargar al incio, dar clic en contenido y agregar el archivo ph.lsp
-![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/appload2.png)
+5.  Dentro de la misma ventana existe la opción cargar al inicio (Startup Suite), dar clic en **contenido** (Contents) y agregar el archivo ph.lsp
+![cargar-inicio](https://i.imgur.com/nY8ttf0.png)
 
 
-(Ya que este archivo contiene todas las funciones del software, y es el que arranca todos los demas archivos.)
-* Ejecutar el comando 
+(Ya que este archivo contiene todas las funciones del software, y es el que arranca todos los demás archivos.)
+6.  Ejecutar el comando 
  ```
 CONFIG
 ```
-* Dirigirse a la pestaña archivos> Ruta de búsqueda de archivo de soporte, Como se observa en la imagen.
-![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/configuracion.png)
-* Dar clic en añadir>examinar y seleccionar la carpeta descargada, despues dar clic en aplicar>aceptar.
+7.  Dirigirse a la pestaña **files** > **Support File Search Path**, Como se observa en la imagen.
+![cargar-carpeta](https://i.imgur.com/I9Pfwto.png)
+8.  Dar clic en **add** > **Browse** > examinar y seleccionar la carpeta descargada, dar clic en **Apply** > **OK**.
 
-* Luego en AutoCAD ejecutar el comando.
+9.  Finalmente en AutoCAD ejecutar el comando.
  ```
 PH
 ```
-* Finalemente aparecera la interfaz de ProHierro Profesional.
+10.  Finalmente aparecerá la interfaz de **ProHierro Free-Esp**.
 
-![This is an image](https://github.com/chdavid97/Prohierro-free/blob/master/Fotos%20wiki/prohierro.PNG)
+![PH-OK](https://i.imgur.com/XKJrbEs.png)
 ### Ejercicio_práctico
 
-Como ayuda del funcionamiento de ProHierro Profesional se recomienda realizar el siguiente ejercicio práctico.
+Como ejemplo del funcionamiento de **ProHierro Free-Esp** se recomienda realizar el siguiente ejercicio práctico.
 
 https://1drv.ms/b/s!Am_2H-Elr5KKbltG6xtSq94brcQ?e=NN2gCj
 
 
 ### Versionado
-Esta es la primera version de ProHierro Profesional Free v1.
-Liberacion del codigo.
+Primera versión libre de **ProHierro Free-Esp** con todas las funcionalidades de su etapa comercial _Pro-Hierro profesional_ y algunas mejoras ya explicadas anteriormente.
+Liberación total del código.
 Compatibilidad con AutoCad 2022.
-Dentro del software
 
 
 ### Autores 
