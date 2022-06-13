@@ -11,9 +11,7 @@
 ***
 > ![Portada](https://i.imgur.com/VuMXILZ.png)
 
-
-
-ProHierro Free-Esp es la versión libre y en español del programa que en su etapa comercial se llamó Pro-Hierro profesional. Software diseñado para ayudar en el dibujo de planos estructurales para la comunidad de Ingenierios Civiles. ProHierro Free-Esp incorpora todas las funcionalidades de su versión comercial más una mejorada matriz de desperdicios. Ahora compatible con la version de AutoCad 2022.
+**ProHierro Free-Esp** es la versión libre y en español del programa que en su etapa comercial se llamó _Pro-Hierro profesional_. Software diseñado para ayudar en el dibujo de planos estructurales para la comunidad de Ingenierios Civiles. ProHierro Free-Esp incorpora todas las funcionalidades de su versión comercial más una mejorada matriz de desperdicios. Ahora compatible con la version de AutoCad 2022.
 
 Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar varios tipos de hierros estructurales, ya sean estos tipos I, C, O, G, o L, asignándoles a estos varias características como las de diámetro de varillas (Fi o Φ), la cantidad, marcas y dimensiones. Los datos anteriores se emplearán para calcular y dibujar automáticamente la planilla de hierros y planilla de desperdicios. ProHierro Free-Esp brinda también ayudas para facilitar el dibujo de los planos estructurales como por ejemplo, las plantas de cimentación, plantas de losa, vigas, columnas, estribos, gradas, bloques para alivianamiento, etc
 ***
@@ -67,11 +65,11 @@ CONFIG
 
 8.  Dar clic en **add** > **Browse** > examinar y seleccionar la carpeta descargada, dar clic en **Apply** > **OK**.
 
-9.  Finalmente en AutoCAD ejecutar el comando.
+9.  Por último en AutoCAD ejecutar el comando.
  ```
 PH
 ```
-10.  Finalmente aparecerá la interfaz de **ProHierro Free-Esp**.
+10.  Y finalmente aparecerá la interfaz de **ProHierro Free-Esp**.
 
 ![PH-OK](https://i.imgur.com/XKJrbEs.png)
 ***
