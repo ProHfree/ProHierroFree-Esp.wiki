@@ -23,7 +23,9 @@ Utilizando cajas de diálogo, el usuario de una manera muy gentil puede dibujar 
 * Instalar AutoCad (Compatible hasta la versión 2022).
 	* Se recomienda para un mejor funcionamiento del ProHierro Free-Esp **AutoCad** en idioma **ingles**.
 * Descargarse todos los archivos de este repositorio.
+***
 ### Instalación
+***
 
 Puede ver el siguiente video: [ Cómo descargar e instalar ProHierro Fre-Español](https://www.youtube.com/) ó
 1.  Descargar todos los archivos de este repositorio.
@@ -34,8 +36,8 @@ APPLOAD
 ```
 
 4.  Dirigirse a la carpeta que contiene los archivos descargados y cargar aquellos que tienen extensión .lsp
-![cargar-LSP](https://i.imgur.com/ZghI4Fo.png)
 
+![cargar-LSP](https://i.imgur.com/ZghI4Fo.png)
 
 Como se puede visualizar en la imagen.
 Los archivos son:
@@ -47,17 +49,22 @@ Los archivos son:
   * OBTENER.LSP
   * ph.LSP
   * plancorte.LSP
+
 5.  Dentro de la misma ventana existe la opción cargar al inicio (Startup Suite), dar clic en **contenido** (Contents) y agregar el archivo ph.lsp
+
 ![cargar-inicio](https://i.imgur.com/nY8ttf0.png)
 
 
 (Ya que este archivo contiene todas las funciones del software, y es el que arranca todos los demás archivos.)
+
 6.  Ejecutar el comando 
  ```
 CONFIG
 ```
 7.  Dirigirse a la pestaña **files** > **Support File Search Path**, Como se observa en la imagen.
+
 ![cargar-carpeta](https://i.imgur.com/I9Pfwto.png)
+
 8.  Dar clic en **add** > **Browse** > examinar y seleccionar la carpeta descargada, dar clic en **Apply** > **OK**.
 
 9.  Finalmente en AutoCAD ejecutar el comando.
@@ -67,20 +74,24 @@ PH
 10.  Finalmente aparecerá la interfaz de **ProHierro Free-Esp**.
 
 ![PH-OK](https://i.imgur.com/XKJrbEs.png)
+***
 ### Ejercicio_práctico
+***
 
 Como ejemplo del funcionamiento de **ProHierro Free-Esp** se recomienda realizar el siguiente ejercicio práctico.
 
 https://1drv.ms/b/s!Am_2H-Elr5KKbltG6xtSq94brcQ?e=NN2gCj
 
-
+***
 ### Versionado
+***
 Primera versión libre de **ProHierro Free-Esp** con todas las funcionalidades de su etapa comercial _Pro-Hierro profesional_ y algunas mejoras ya explicadas anteriormente.
 Liberación total del código.
 Compatibilidad con AutoCad 2022.
 
-
+***
 ### Autores 
+***
 * Ing Gustavo Navas
 * Ing Wladimir Naranjo
 * Ing Alexander Gavilanes
@@ -95,7 +106,9 @@ Compatibilidad con AutoCad 2022.
 * Ing Daniel Solano
 * Ing Glenda Tapia
 
-### Licencia 
+***
+### Licencia
+***
 
 MIT License
 
